@@ -1,0 +1,378 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pocket Plans | Micro-Adventures Near You</title>
+  <meta
+    name="description"
+    content="Discover short, affordable micro-adventures for your free time."
+  >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+   media="print" onload="this.media='all'">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Announcement -->
+  <div class="announcement">
+    <strong>Practice project:</strong> discover a small adventure for your next free afternoon.
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#home" aria-label="Pocket Plans home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M14.9 9.1 13.2 13l-4.1 1.9 1.7-4.1 4.1-1.7Z" fill="currentColor"/>
+          </svg>
+        </span>
+        Pocket Plans
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#discover">Discover</a>
+        <a href="#random">Surprise me</a>
+        <a href="#saved">Saved plans</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-button theme-button"
+          id="themeButton"
+          type="button"
+          aria-label="Switch theme"
+          title="Switch theme"
+        ></button>
+
+        <a class="button button-primary nav-cta" href="#discover">
+          Find a plan
+        </a>
+
+        <button
+          class="icon-button mobile-toggle"
+          id="menuButton"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="#discover">Discover</a>
+      <a href="#random">Surprise me</a>
+      <a href="#saved">Saved plans</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-layout">
+        <div class="hero-copy-area">
+          <div class="hero-badge">
+            <span class="live-dot"></span>
+            12 fresh ideas ready to explore
+          </div>
+
+          <h1>
+            Small plans.
+            <span class="gradient-text">Unforgettable escapes.</span>
+          </h1>
+
+          <p class="hero-copy">
+            Find short adventures for ordinary days. Explore hidden viewpoints,
+            late-night walks, creative challenges and quiet places without
+            planning an entire holiday.
+          </p>
+
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#discover">
+              Explore adventures
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+
+            <button class="button button-secondary" id="heroRandomButton" type="button">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Surprise me
+            </button>
+          </div>
+
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span class="avatar">AM</span>
+              <span class="avatar">JK</span>
+              <span class="avatar">LS</span>
+              <span class="avatar">+</span>
+            </div>
+            <span>Made for curious people with 30 minutes to 3 hours free.</span>
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="Featured adventure">
+          <div class="orbit" aria-hidden="true"></div>
+
+          <article class="featured-plan">
+            <div class="featured-visual">
+              <span class="featured-label">Tonight's pick</span>
+              <div class="featured-moon" aria-hidden="true"></div>
+            </div>
+
+            <div class="featured-content">
+              <h3>Midnight Viewpoint Walk</h3>
+              <p>
+                Find a safe high point, bring a warm drink and watch the city
+                lights for one quiet hour.
+              </p>
+
+              <div class="featured-meta">
+                <span class="meta-pill">60 min</span>
+                <span class="meta-pill">Free</span>
+                <span class="meta-pill">Night</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="floating-note note-one">12 minutes away</div>
+          <div class="floating-note note-two">Best after sunset</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Discover -->
+    <section class="section discover" id="discover">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Find your next escape</span>
+          <h2>What are you in the mood for?</h2>
+          <p>
+            Search the collection or filter it by category, available time and
+            budget.
+          </p>
+        </div>
+
+        <div class="search-panel">
+          <label class="field">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/>
+              <path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search ideas, moods or places"
+              aria-label="Search adventures"
+            >
+          </label>
+
+          <label class="field">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <select id="timeFilter" aria-label="Filter by duration">
+              <option value="all">Any duration</option>
+              <option value="30">30 minutes</option>
+              <option value="60">Up to 1 hour</option>
+              <option value="120">Up to 2 hours</option>
+              <option value="180">Up to 3 hours</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H20v14H6.5A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M16 10h4v4h-4a2 2 0 1 1 0-4Z" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+            <select id="budgetFilter" aria-label="Filter by budget">
+              <option value="all">Any budget</option>
+              <option value="free">Free</option>
+              <option value="low">Under $10</option>
+              <option value="medium">Under $25</option>
+            </select>
+          </label>
+
+          <button class="button button-primary" id="searchButton" type="button">
+            Search
+          </button>
+        </div>
+
+        <div class="category-row" id="categoryRow">
+          <button class="category-button active" type="button" data-category="all">
+            All plans
+          </button>
+          <button class="category-button" type="button" data-category="nature">
+            Nature
+          </button>
+          <button class="category-button" type="button" data-category="night">
+            After dark
+          </button>
+          <button class="category-button" type="button" data-category="creative">
+            Creative
+          </button>
+          <button class="category-button" type="button" data-category="food">
+            Food
+          </button>
+          <button class="category-button" type="button" data-category="solo">
+            Solo
+          </button>
+          <button class="category-button" type="button" data-category="friends">
+            With friends
+          </button>
+        </div>
+
+        <div class="results-bar">
+          <strong>Recommended plans</strong>
+          <span class="results-count" id="resultsCount">12 adventures</span>
+        </div>
+
+        <div class="adventure-grid" id="adventureGrid"></div>
+      </div>
+    </section>
+
+    <!-- Random adventure -->
+    <section class="section random-section" id="random">
+      <div class="container random-layout">
+        <div class="random-copy">
+          <span class="eyebrow">No decisions required</span>
+          <h2>Let chance choose your next plan.</h2>
+          <p>
+            Press the button and Pocket Plans will select one adventure from
+            the collection. Keep clicking until one feels right.
+          </p>
+
+          <button class="button button-primary" id="randomButton" type="button">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="9" cy="9" r="1" fill="currentColor"/>
+              <circle cx="15" cy="9" r="1" fill="currentColor"/>
+              <circle cx="9" cy="15" r="1" fill="currentColor"/>
+              <circle cx="15" cy="15" r="1" fill="currentColor"/>
+            </svg>
+            Pick another plan
+          </button>
+        </div>
+
+        <article class="random-card" id="randomCard">
+          <div class="random-visual">
+            <div class="random-icon" id="randomIcon"></div>
+          </div>
+
+          <div class="random-content">
+            <small>Your random adventure</small>
+            <h3 id="randomTitle">Golden Hour Photo Walk</h3>
+            <p id="randomDescription">
+              Pick one colour and photograph 15 things in that colour before
+              the sun goes down.
+            </p>
+            <div class="featured-meta" id="randomMeta"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Saved -->
+    <section class="section" id="saved">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Your collection</span>
+          <h2>Saved plans</h2>
+          <p>
+            Tap the heart on any adventure. Your choices stay saved in this
+            browser even after you refresh the page.
+          </p>
+        </div>
+
+        <div class="adventure-grid" id="savedGrid"></div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="cta-band" id="about">
+      <div class="container">
+        <div class="cta-inner">
+          <div>
+            <h2>A free afternoon is enough for an adventure.</h2>
+            <p>Start small, go somewhere different and make an ordinary day memorable.</p>
+          </div>
+
+          <a class="button button-secondary" href="#discover">
+            Find my next plan
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M14.9 9.1 13.2 13l-4.1 1.9 1.7-4.1 4.1-1.7Z" fill="currentColor"/>
+            </svg>
+          </span>
+          Pocket Plans
+        </a>
+
+        <p>
+          Micro-adventures for people who want to leave the house without
+          planning a full trip.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="#discover">All plans</a>
+        <a href="#random">Random plan</a>
+        <a href="#saved">Saved plans</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Categories</h3>
+        <a href="#discover">Nature</a>
+        <a href="#discover">After dark</a>
+        <a href="#discover">Creative</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Project</h3>
+        <a href="#about">About</a>
+        <a href="#home">Back to top</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>آ© <span id="currentYear"></span> Pocket Plans.</span>
+      <span>A front-end practice project built with HTML, CSS and JavaScript.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
